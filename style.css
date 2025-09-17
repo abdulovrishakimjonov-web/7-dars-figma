@@ -1,0 +1,11 @@
+
+
+.container {
+    width: 90%;
+    max-width: 1160px;
+    margin: 0 auto;
+} 
+
+a {
+    text-decoration: none;
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARSHIN</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./img/image 1 (2).png" type="image/x-icon" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-slate-200">
+
+<header class="p-2 sm:p-4 mb-4">
+        <div class="container mx-auto">
+            <div class="flex items-center justify-between bg-white p-2 sm:p-3 rounded-3xl">
+                <div class="flex-shrink-0">
+                    <img src="./img/arsh_tech (2) 1.svg" alt="" class="h-8 sm:h-10">
+                </div>
+                <div class="hidden md:flex gap-4 lg:gap-6">
+                    <button class="text-sm lg:text-[16px] px-3 lg:px-4 py-2 bg-slate-300 cursor-pointer rounded-3xl hover:bg-slate-200 transition-colors">Услуги</button>
+                    <button class="text-sm lg:text-[16px] px-3 lg:px-4 py-2 bg-slate-300 cursor-pointer rounded-3xl hover:bg-slate-200 transition-colors">Схема работы</button>
+                    <button class="text-sm lg:text-[16px] px-3 lg:px-4 py-2 bg-slate-300 cursor-pointer rounded-3xl hover:bg-slate-200 transition-colors">Контакты</button>
+                </div>
+                <div class="md:hidden">
+                    <button class="p-2 text-gray-600 hover:text-gray-900" onclick="toggleMobileMenu()">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="hidden sm:block">
+                    <a class="text-base lg:text-[20px] font-medium hover:text-blue-600 transition-colors" href="tel:+78432532281">+7 (843) 253-22-81</a>
+                </div>
+            </div>
+            <div id="mobileMenu" class="md:hidden bg-white mt-2 rounded-3xl p-4 shadow-lg hidden">
+                <div class="flex flex-col gap-3">
+                    <button class="text-left py-2 px-4 hover:bg-slate-100 rounded-lg transition-colors">Услуги</button>
+                    <button class="text-left py-2 px-4 hover:bg-slate-100 rounded-lg transition-colors">Схема работы</button>
+                    <button class="text-left py-2 px-4 hover:bg-slate-100 rounded-lg transition-colors">Контакты</button>
+                    <a class="py-2 px-4 font-medium text-blue-600 hover:text-blue-700 transition-colors" href="tel:+78432532281">+7 (843) 253-22-81</a>
+                </div>
+            </div>
+        </div>
+    </header>
+<!-- header end -->
+ 
+<section class="mb-10 sm:mb-16 lg:mb-20 px-4">
+    <div class="container mx-auto">
+        <div class="flex flex-col lg:flex-row gap-3 lg:gap-4">
+            <div class="flex flex-col gap-4 sm:gap-6 lg:gap-8 flex-1">
+                <div class="w-full bg-white hover:bg-slate-100 flex flex-col sm:flex-row p-3 sm:p-4 lg:p-6 rounded-2xl lg:rounded-3xl shadow-sm">
+                    <div class="flex-1 mb-4 sm:mb-0">
+                        <div class="flex flex-wrap gap-2 mb-4 sm:mb-6">
+                            <button class="px-3 py-1 sm:px-4 sm:py-1.5 cursor-pointer bg-slate-500 text-slate-100 text-xs sm:text-sm rounded-3xl">видеонаблюдение</button>
+                            <button class="px-3 py-1 sm:px-4 sm:py-1.5 cursor-pointer bg-slate-500 text-slate-100 text-xs sm:text-sm rounded-3xl">Казань</button>
+                        </div>
+                        <h1 class="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl mb-2 sm:mb-4 font-medium leading-tight">
+                            Установка и продажа <br class="hidden sm:block"> систем видеонаблюдения
+                        </h1>
+                        <p class="text-sm sm:text-base lg:text-lg text-slate-500">Понятным языком объясняем технические термины</p>
+                    </div>
+                    <div class="flex justify-center sm:justify-end flex-shrink-0">
+                        <img src="./img/Frame 104 (2).png" alt="" class="max-w-full h-auto max-h-48 sm:max-h-64 lg:max-h-80 object-contain">
+                    </div>
+                </div>
+                <div class="w-full bg-slate-400 flex hover:bg-slate-500  flex-col sm:flex-row gap-6 sm:gap-12 lg:gap-20 p-3 sm:p-4 lg:p-6 rounded-2xl lg:rounded-3xl">
+                    <div class="flex-1">
+                        <h1 class="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl text-white mb-3 sm:mb-4 lg:mb-6 font-medium">ARSHIN TECH</h1>
+                        <p class="text-sm sm:text-base lg:text-lg mb-6 sm:mb-8 text-white leading-relaxed">
+                            Объединение профессионалов, с большим опытом <br class="hidden lg:block"> работы в сфере систем видеонаблюдения, контроля <br class="hidden lg:block"> доступа и видеодомофонии.</p>
+                        <button class="w-full sm:w-auto min-w-[200px] lg:min-w-[247px] h-10 sm:h-12 lg:h-[45px] bg-white text-base sm:text-lg lg:text-[22px] rounded-3xl flex items-center justify-center px-3 sm:px-4 gap-2 sm:gap-3 cursor-pointer text-blue-950 font-medium hover:bg-gray-100 transition-colors">
+                            <span>Оставить заявку</span>
+                            <img src="./img/стрела.svg" alt="" class="w-4 h-4 sm:w-5 sm:h-5">
+                        </button>
+                    </div>
+                    <div class="flex justify-center sm:justify-end flex-shrink-0">
+                        <img src="./img/Frame 103.png" alt="" class="max-w-full h-auto max-h-48 sm:max-h-64 lg:max-h-80 object-contain">
+                    </div>
+                </div>
+            </div>
+            <div class="w-full lg:w-auto flex justify-center lg:block order-first lg:order-last">
+                <img class="w-full max-w-md lg:max-w-none lg:w-auto h-48 sm:h-64 lg:h-[500px] xl:h-[635px] object-cover lg:object-contain rounded-2xl lg:rounded-3xl" src="./img/image 1 (2).png" alt="">
+            </div>  
+        </div>
+    </div>
+</section>
+<!-- showcese end -->
+
+
+<section class="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center items-center mb-10 sm:mb-16 lg:mb-20 px-4">
+    <img src="./img/Frame 76.png" alt="" class="w-full cursor-pointer sm:w-auto max-w-xs sm:max-w-sm lg:max-w-none h-auto object-contain">
+    <img src="./img/Frame 76.png" alt="" class="w-full cursor-pointer sm:w-auto max-w-xs sm:max-w-sm lg:max-w-none h-auto object-contain">
+    <img src="./img/Frame 76.png" alt="" class="w-full cursor-pointer sm:w-auto max-w-xs sm:max-w-sm lg:max-w-none h-auto object-contain">
+</section>
+
+<section class="py-8 sm:py-12 lg:py-16 px-4">
+    <div class="container mx-auto">
+        <div class="flex flex-col lg:flex-row gap-6 lg:gap-10">
+            <div class="w-full lg:w-[360px] bg-white p-4 sm:p-6 rounded-2xl lg:rounded-3xl shadow-sm lg:flex-shrink-0">
+                <button class="px-4 cursor-pointer py-1.5 mb-4 sm:mb-6 bg-slate-500 rounded-3xl text-white text-sm hover:bg-slate-600 transition-colors">преимущества</button>
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl xl:text-[45px] mb-4 sm:mb-6 lg:mb-9 font-medium leading-tight">ПОЧЕМУ НАС ВЫБИРАЮТ?</h2>
+                <p class="text-sm sm:text-base mb-3 sm:mb-4 font-medium text-gray-700 leading-relaxed">Наша компания проектирует, поставляет оборудование и  реализует проекты любой сложности на протяжении 5 лет.</p>
+                <p class="text-sm  sm:text-base mb-6 sm:mb-8 lg:mb-12 font-medium text-gray-700 leading-relaxed">Мы используем только современное оборудование и выполняем монтаж в  рамках индивидуального запроса клиента.</p>
+                <button class="w-full sm:w-auto min-w-[250px] lg:w-[322px] h-10 sm:h-12 lg:h-[42px] bg-blue-800 hover:bg-blue-900 text-white text-base sm:text-lg rounded-2xl cursor-pointer transition-colors">Смотреть презентации</button>
+            </div>
+            
+            <div class="flex-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8 xl:gap-10">
+                    <div class="bg-slate-400 rounded-2xl lg:rounded-3xl p-4 sm:p-6 hover:bg-slate-500 transition-colors">
+                        <img class="mb-4 sm:mb-6 lg:mb-8 w-12 h-12 sm:w-16 sm:h-16" src="./img/Frame 80.svg" alt="">
+                        <p class="text-white text-sm sm:text-base mb-2">Обязательный выезд специалиста <br class="hidden sm:block"> на объект до начала работ</p>
+                        <p class="text-white font-medium text-sm sm:text-base">для точного расчёта стоимости</p>
+                    </div>
+                    
+                    <div class="bg-slate-400 rounded-2xl lg:rounded-3xl p-4 sm:p-6 hover:bg-slate-500 transition-colors">
+                        <img class="mb-4 sm:mb-6 lg:mb-8 w-12 h-12 sm:w-16 sm:h-16" src="./img/Frame 80.svg" alt="">
+                        <p class="text-white text-sm sm:text-base mb-2">Обязательный выезд специалиста <br class="hidden sm:block"> на объект до начала работ</p>
+                        <p class="text-white font-medium text-sm sm:text-base">для точного расчёта стоимости</p>
+                    </div>
+                    
+                    <div class="bg-slate-400 rounded-2xl lg:rounded-3xl p-4 sm:p-6 hover:bg-slate-500 transition-colors">
+                        <img class="mb-4 sm:mb-6 lg:mb-8 w-12 h-12 sm:w-16 sm:h-16" src="./img/Frame 80.svg" alt="">
+                        <p class="text-white text-sm sm:text-base mb-2">Обязательный выезд специалиста <br class="hidden sm:block"> на объект до начала работ</p>
+                        <p class="text-white font-medium text-sm sm:text-base">для точного расчёта стоимости</p>
+                    </div>
+                    
+                    <div class="bg-slate-400 rounded-2xl lg:rounded-3xl p-4 sm:p-6 hover:bg-slate-500 transition-colors">
+                        <img class="mb-4 sm:mb-6 lg:mb-8 w-12 h-12 sm:w-16 sm:h-16" src="./img/Frame 80.svg" alt="">
+                        <p class="text-white text-sm sm:text-base mb-2">Чистый монтаж на объектах <br class="hidden sm:block"> с готовым ремонтом! В работе</p>
+                        <p class="text-white font-medium text-sm sm:text-base">для точного расчёта стоимости</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- abut end  -->
+
+<section class="mb-20">
+    <div class="container">
+        <div class="w-[100%] bg-white p-2 sm:p-4 rounded-3xl">
+            <div class="flex flex-col lg:flex-row justify-between gap-4 lg:gap-0">
+                <h2 class="text-[24px] sm:text-[32px] lg:text-[45px] font-medium text-center lg:text-left">УСЛУГИ <br> ARSHIN TECH</h2>
+                <div class="flex flex-col gap-2 sm:gap-4 items-center">
+                    <div class="flex flex-wrap justify-center gap-1 sm:gap-2">
+                        <button class="w-[120px] sm:w-[147px] cursor-pointer text-white h-[28px] bg-slate-400 text-[12px] sm:text-[14px] rounded-3xl hover:bg-slate-300">видеонаблюдение</button>
+                        <button class="w-[80px] sm:w-[99px] cursor-pointer text-white h-[28px] bg-slate-400 text-[12px] sm:text-[14px] rounded-3xl hover:bg-slate-300">домофония</button>
+                        <button class="w-[90px] sm:w-[111px] cursor-pointer text-white h-[28px] bg-slate-400 text-[12px] sm:text-[14px] rounded-3xl hover:bg-slate-300">умные замки</button>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-1 sm:gap-2">
+                        <button class="w-[130px] sm:w-[154px] cursor-pointer text-white h-[28px] bg-slate-400 text-[12px] sm:text-[14px] rounded-3xl hover:bg-slate-300">распознавание лиц</button>
+                        <button class="w-[180px] sm:w-[243px] cursor-pointer text-white h-[28px] bg-slate-400 text-[12px] sm:text-[14px] rounded-3xl hover:bg-slate-300">видеосистемы для спецтехники</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col xl:flex-row justify-between gap-6 xl:gap-4 mt-6">
+                <div class="flex flex-col gap-6 sm:gap-10">
+                   <div class="w-full sm:w-[440px] bg-slate-400 rounded-3xl p-2 hover:bg-slate-500">
+                    <h2 class="flex mb-5 justify-between text-[18px] sm:text-[22px] text-white font-medium">Домофония<img src="./img/Frame 88.svg" alt="" class="w-6 h-6 sm:w-auto sm:h-auto"></h2>
+                    <p class="text-[14px] sm:text-[16px] text-white">Позволяет на этапе звонка точно <br class="hidden sm:block"> определить, кто к вам пришёл и позвать <br class="hidden sm:block"> на помощь в случае необходимости</p>
+                   </div> 
+                   <div class="w-full sm:w-[440px] bg-slate-400 rounded-3xl p-2 hover:bg-slate-500">
+                    <h2 class="flex mb-5 justify-between text-[18px] sm:text-[22px] text-white font-medium">Умные замки<img src="/img/Frame 89.svg" alt="" class="w-6 h-6 sm:w-auto sm:h-auto"></h2>
+                    <p class="text-[14px] sm:text-[16px] text-white">Надёжность и высокая степень защиты <br class="hidden sm:block"> от взлома выгодно отличает умные замки <br class="hidden sm:block"> от обычных механических</p>
+                   </div>
+                   <div class="w-full sm:w-[440px] bg-slate-400 rounded-3xl p-2 hover:bg-slate-500">
+                    <h2 class="flex mb-5 justify-between text-[18px] sm:text-[22px] text-white font-medium">Видеонаблюдение<img src="./img/Frame 86.svg" alt="" class="w-6 h-6 sm:w-auto sm:h-auto"></h2>
+                    <p class="text-[14px] sm:text-[16px] text-white">Позволяет обеспечить безопасность <br class="hidden sm:block"> прав человека, частной <br class="hidden sm:block"> и государственной собственности</p>
+                   </div>
+                </div>
+                <div class="flex flex-col gap-6 sm:gap-10">
+                    <div class="w-full sm:w-[280px] bg-slate-400 rounded-3xl p-2 hover:bg-slate-500">
+                    <h2 class="flex mb-26 justify-between text-[18px] sm:text-[22px] text-white font-medium">Системы <br> распознавания лиц<img src="./img/Frame 87.svg" alt="" class="w-6 h-6 sm:w-auto sm:h-auto"></h2>
+                    <p class="text-[14px] sm:text-[16px] text-white">Идентификации личности <br class="hidden sm:block"> при помощи сканирования лица</p>
+                   </div>
+                    <div class="w-full sm:w-[280px] bg-slate-400 rounded-3xl p-2 hover:bg-slate-500">
+                    <h2 class="flex mb-13 justify-between text-[18px] sm:text-[22px] text-white font-medium">Видеосистемы <br> для спецтехники<img src="./img/Frame 86 (1).svg" alt="" class="w-6 h-6 sm:w-auto sm:h-auto"></h2>
+                    <p class="text-[14px] sm:text-[16px] text-white">Позволяют решить задачи, <br class="hidden sm:block"> связанные с работами <br class="hidden sm:block"> при ведении строительства, <br class="hidden sm:block"> монтажа и производства.</p>
+                   </div>
+                </div>
+                <div class="flex justify-center xl:justify-start">
+                    <img src="./img/image 4.png" alt="" class="max-w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- main end -->
+
+
+<section class="mb-20">
+    <div class="container">
+        <div class="w-[100%] flex flex-col xl:flex-row justify-between bg-slate-400 p-2 sm:p-4 rounded-3xl gap-6 xl:gap-0">
+          <div class="order-2 xl:order-1">
+            <div class="flex flex-wrap gap-1 sm:gap-2 mb-4 sm:mb-6">
+                <button class="w-[120px] sm:w-[147px] cursor-pointer h-[28px] bg-white rounded-3xl text-blue-700 hover:bg-slate-300 text-[12px] sm:text-[14px]">видеонаблюдение</button>
+                <button class="w-[80px] sm:w-[99px] cursor-pointer h-[28px] bg-white rounded-3xl text-blue-700 hover:bg-slate-300 text-[12px] sm:text-[14px]">домофония</button>
+                <button class="w-[65px] sm:w-[78px] cursor-pointer mb-13 h-[28px] bg-white rounded-3xl text-blue-700 hover:bg-slate-300 text-[12px] sm:text-[14px]">Novicam</button>
+            </div>
+            <h3 class="text-[28px] sm:text-[36px] lg:text-[45px] mb-4 sm:mb-8 font-medium text-white text-center xl:text-left">ПРЕЗЕНТАЦИИ</h3>
+            <p class="text-[14px] sm:text-[16px] mb-8 sm:mb-20 text-white text-center xl:text-left">Ознакомьтесь с презентациями, чтобы понять <br class="hidden sm:block"> какие проблемы мы поможем вам решить</p>
+            <div class="flex justify-center xl:justify-start">
+                <button class="w-[200px] sm:w-[247px] cursor-pointer h-[45px] text-[16px] sm:text-[18px] text-blue-700 rounded-3xl bg-white flex items-center justify-center gap-2 sm:gap-3 font-medium px-4 sm:px-6 hover:bg-slate-200">Оставить заявку<img src="./img/стрела (1).svg" alt="" class="w-4 h-4 sm:w-auto sm:h-auto"></button>
+            </div>
+          </div>
+          <div class="order-1 xl:order-2">
+            <div class="w-full sm:w-[640px] mb-6 sm:mb-10 hover:bg-slate-200 bg-white rounded-3xl p-3 sm:p-4 mx-auto">
+                <h2 class="text-[16px] sm:text-[18px] mb-6 sm:mb-10">.PDF</h2>
+                <p class="text-[16px] sm:text-[18px] font-medium flex justify-between items-center">Как следить за порядком в подёезде?<img src="./img/скачать.svg" alt="" class="w-5 h-5 sm:w-auto sm:h-auto ml-2"></p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-4 sm:gap-10">
+                <div class="w-full sm:w-[300px] bg-blue-900 rounded-3xl hover:bg-blue-950 p-3 sm:p-4">
+                <h2 class="text-[16px] sm:text-[18px] text-white mb-6 sm:mb-25">.PDF</h2>
+                <p class="text-[16px] sm:text-[18px] font-medium text-white flex justify-between items-center">Видеонаблюдение <br> во дворе<img src="./img/скачать при наведении.svg" alt="" class="w-5 h-5 sm:w-auto sm:h-auto ml-2"></p>
+            </div>
+            <div class="w-full sm:w-[300px] bg-white rounded-3xl hover:bg-slate-200 p-3 sm:p-4">
+                <h2 class="text-[16px] sm:text-[18px] mb-6 sm:mb-25">.PDF</h2>
+                <p class="text-[16px] sm:text-[18px] font-medium flex justify-between items-center">Домофония <br> novicam<img src="./img/скачать.svg" alt="" class="w-5 h-5 sm:w-auto sm:h-auto ml-2"></p>
+            </div>
+            </div>
+          </div>
+        </div>
+    </div>
+</section>
+<!-- end -->
+
+
+<section class="mb-20">
+    <div class="container">
+        <div class="w-[100%] bg-white rounded-3xl p-2 sm:p-4">
+          <div class="flex flex-col sm:flex-row gap-4 sm:gap-110 items-center mb-6 sm:mb-10">
+            <h2 class="text-[28px] sm:text-[36px] lg:text-[45px] text-center sm:text-left">АКЦИИ</h2>
+            <p class="text-[16px] sm:text-[18px] text-center sm:text-left">Предложения с ещё большей <br class="hidden sm:block"> выгодой для вас</p>
+          </div>
+          <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-4 ">
+            <div class="w-full lg:w-[540px] bg-blue-800 rounded-3xl flex flex-col sm:flex-row items-center gap-4 sm:gap-15 p-2 hover:bg-blue-950 ">
+                <div class="text-center sm:text-left order-2 sm:order-1 ">
+                    <button class="text-[12px] sm:text-[14px] cursor-pointer text-blue-800 mb-4 sm:mb-20 bg-white w-[80px] sm:w-[92px] h-[28px] rounded-3xl hover:bg-slate-200">бесплатно</button>
+                    <h3 class="text-[18px] sm:text-[22px] text-white font-medium">Каждая четвертая камера <br> бесплатно</h3>
+                </div>
+                <div class="order-1 sm:order-2">
+                    <img src="./img/Frame 105.png" alt="" class="max-w-full h-auto">
+                </div>
+            </div>
+             <div class="w-full lg:w-[540px] bg-blue-800 rounded-3xl flex flex-col sm:flex-row items-center gap-4 sm:gap-15 p-2 hover:bg-blue-950">
+                <div class="text-center sm:text-left order-2 sm:order-1">
+                    <div class="flex flex-wrap justify-center sm:justify-start gap-1 sm:gap-2 mb-4 sm:mb-20">
+                        <button class="text-[12px] sm:text-[14px] cursor-pointer text-blue-800 bg-white w-[40px] sm:w-[50px] h-[28px] rounded-3xl hover:bg-slate-200">20%</button>
+                        <button class="text-[12px] sm:text-[14px] cursor-pointer text-blue-800 bg-white w-[130px] sm:w-[155px] h-[28px] rounded-3xl hover:bg-slate-200">домофоны Novicam</button>
+                    </div>
+                    <h3 class="text-[18px] sm:text-[22px] text-white font-medium">скидка 20% при покупке <br class="hidden sm:block"> от 10000 руб. на <br class="hidden sm:block"> домофоны Novicam</h3>
+                </div>
+                <div class="order-1 sm:order-2">
+                    <img src="./img/Frame 106.png" alt="" class="max-w-full h-auto">
+                </div>
+            </div>
+          </div>
+        </div>
+    </div>
+</section>
+<!-- end -->
+
+<section class="mb-20">
+    <div class="container">
+        <div class="w-[100%] bg-white flex flex-col lg:flex-row justify-between p-2 sm:p-4 rounded-3xl gap-6 lg:gap-0">
+            <div class="text-center lg:text-left">
+                <h2 class="text-[28px] sm:text-[36px] lg:text-[45px] font-medium">Заявка на подбор <br class="hidden sm:block"> оборудования</h2>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-6 sm:gap-10">
+                <div class="w-full sm:w-[280px] lg:w-[300px] bg-blue-800 rounded-3xl p-2 hover:bg-blue-950">
+                   <img class="mb-3 sm:mb-5 w-6 h-6 sm:w-auto sm:h-auto" src="/img/галочка.svg" alt="">
+                   <p class="text-[16px] sm:text-[18px] text-white font-medium">Заполните заявку на <br class="hidden sm:block"> бесплатный расчёт</p>
+                </div>
+                <div class="w-full sm:w-[280px] lg:w-[300px] bg-blue-800 rounded-3xl p-2 hover:bg-blue-950">
+                   <img class="mb-3 sm:mb-5 w-6 h-6 sm:w-auto sm:h-auto" src="/img/галочка.svg" alt="">
+                   <p class="text-[16px] sm:text-[18px] text-white font-medium">Мы сформируем оптимальный <br class="hidden sm:block"> список требуемого</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end -->
+
+<section class="mb-20">
+    <div class="container">
+       <div class="w-[100%] bg-white p-2 sm:p-4 rounded-3xl">
+        <div class="w-[100%] bg-slate-400 flex flex-col lg:flex-row items-start gap-4 lg:gap-8 rounded-3xl p-3 mb-6 sm:mb-10 hover:bg-slate-500">
+            <div class="flex flex-col gap-3 sm:gap-4 w-full lg:w-auto">
+                <p class="text-[16px] sm:text-[18px] text-slate-300 font-medium">Шаг 1. Ваши контактные данные</p>
+                <input class="w-full sm:w-[320px] lg:w-[418px] h-[39px] bg-white rounded-3xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="ФИО">
+                <input class="w-full sm:w-[320px] lg:w-[418px] h-[39px] bg-white rounded-3xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="Компания">
+                <input class="w-full sm:w-[320px] lg:w-[418px] h-[39px] bg-white rounded-3xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="Город">
+            </div>
+            <div class="flex flex-col gap-3 sm:gap-4 w-full lg:w-auto">
+                <div class="h-[24px] sm:h-[27px]"></div> 
+                <input class="w-full sm:w-[320px] lg:w-[418px] h-[39px] bg-white rounded-3xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="email">
+                <input class="w-full sm:w-[320px] lg:w-[418px] h-[39px] bg-white rounded-3xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="Номер телефона">
+            </div>
+        </div>
+
+        <!-- Steps 2 & 3 -->
+        <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-4 mb-6 sm:mb-10">
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 2. Размер помещения</h3>
+                <div class="flex flex-col sm:flex-row gap-4 sm:gap-40 ">
+                <div class="space-y-2">
+                <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Квартира</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Дом</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Дом</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Офис</p>
+               </div>
+               <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Магазин</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Склад</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Производственное помещение</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Учебное заведение</p>
+               </div>
+               </div>
+            </div>
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 3. Объект наблюдения</h3>
+                <div class="flex flex-col sm:flex-row gap-4 sm:gap-40 ">
+                <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">до 20 м²</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">20-50</p>
+               </div>
+               <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">50-100</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">более 100</p>
+               </div>
+               </div>
+            </div>
+        </div>
+
+        <!-- Steps 4 & 5 -->
+        <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-4 mb-6 sm:mb-10">
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 4. Разрешение записи видео</h3>
+                <div class="flex flex-col sm:flex-row gap-4 sm:gap-40">
+                <div class="space-y-2">
+                <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Низкое</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Среднее</p>
+               </div>
+               <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Высокое</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">FullHd</p>
+               </div>
+               </div>
+            </div>
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 5. Объем видеоархива</h3>
+                <div class="flex flex-col sm:flex-row justify-between gap-4">
+                <div class="space-y-2">
+                <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">До 3-х дней</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">До 7-ми дней</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">До 14-ти дней</p>
+               </div>
+               <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">1 месяц</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Более 1 месяца</p>
+               </div>
+               </div>
+            </div>
+        </div>
+
+        <!-- Steps 6 & 7 -->
+        <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-4 mb-6 sm:mb-10">
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 6. Расстояние от камер до видеорегистратора</h3>
+                <div class="flex flex-col sm:flex-row justify-between gap-4 ">
+                <div class="space-y-2">
+                <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Менее 100м</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">100-300м</p>
+               </div>
+               <div class="space-y-2">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">300-1000м</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Более 1000м</p>
+               </div>
+               </div>
+            </div>
+            <div class="w-full lg:w-[540px] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 7. Расстояние от камеры до источника питания</h3>
+                <div class="flex flex-col sm:flex-row justify-between gap-4">
+                <div class="space-y-2">
+                <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Менее 10м</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">10-30 м</p>
+               </div>
+               <div class="space-y-2 ">
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">30-50 м</p>
+               <p class="text-[14px] sm:text-[16px] text-white flex items-center gap-2"><input type="checkbox" class="w-4 h-4">Более 50 м</p>
+               </div>
+               </div>
+            </div>
+        </div>
+
+        <!-- Steps 8 & 9 -->
+        <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-4 mb-6 sm:mb-10">
+            <div class="w-full lg:w-[540px] bg-slate-400 hover:bg-slate-500 rounded-3xl p-3 sm:p-4">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 8. Назначение камер</h3>
+                <div class="flex justify-between">
+                <div class="w-full">
+                <input class="w-full lg:w-[419px] h-[40px] sm:h-[50px] bg-white rounded-2xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="Опишите назначение камер...">
+               </div>
+               </div>
+            </div>
+            <div class="w-full lg:w-[540px] bg-slate-400 hover:bg-slate-500 rounded-3xl p-3 sm:p-4">
+                <h3 class="text-[14px] sm:text-[16px] mb-3 sm:mb-4 text-white">Шаг 9. Объект наблюдения</h3>
+                <div class="flex justify-between">
+                    <input class="w-full lg:w-[203px] h-[40px] sm:h-[50px] bg-white rounded-2xl p-2 text-[14px] sm:text-[16px]" type="text" placeholder="Укажите объект...">
+               </div>
+            </div>
+        </div>
+
+        <!-- Step 10  -->
+        <div class="w-[100%] bg-slate-400 rounded-3xl p-3 sm:p-4 hover:bg-slate-500">
+           <div>
+            <h3 class="text-[16px] sm:text-[18px] mb-4 sm:mb-8 text-slate-300">Шаг 10. Ваши примечания и пожелания</h3>
+            <textarea class="w-full lg:w-[619px] mb-6 sm:mb-10 h-[60px] sm:h-[89px] bg-white rounded-3xl p-3 text-[14px] sm:text-[16px] resize-none" placeholder="Введите ваши комментарии и пожелания..."></textarea>
+            <div class="flex justify-center lg:justify-start">
+                <button class="w-[200px] cursor-pointer sm:w-[247px] h-[45px] text-[16px] sm:text-[18px] text-blue-700 rounded-3xl bg-white flex items-center justify-center gap-2 sm:gap-3 font-medium px-4 sm:px-6 hover:bg-slate-200">Оставить заявку<img src="./img/стрела (1).svg" alt="" class="w-4 h-4 sm:w-auto sm:h-auto"></button>
+            </div>
+           </div>
+        </div>
+       </div>
+    </div>
+</section>
+<!-- end -->
+
+<footer>
+    <div class="container">
+        <div class="bg-white w-[100%] rounded-3xl p-2 sm:p-4">
+            <div class="flex flex-col lg:flex-row justify-between gap-6 lg:gap-0">
+                <div class="text-center lg:text-left">
+                    <img class="mb-4 sm:mb-9 mx-auto lg:mx-0 max-w-[150px] sm:max-w-none" src="./img/arsh_tech (1) 2.png" alt="">
+                    <div class="mb-4">
+                        <b class="text-[16px] sm:text-[18px] font-medium block">idea@arshin-tech.ru</b>
+                        <a class="text-[16px] sm:text-[18px] font-medium" href="./index.html">+7 (843) 253-22-81</a>
+                    </div>
+                    <p class="text-[12px] sm:text-[14px] text-slate-400">Политика <br class="hidden sm:block"> конфиденциальности</p>
+                </div>
+                <div class="text-center lg:text-left">
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2 mb-6 sm:mb-30">
+                        <button class="w-[70px] cursor-pointer sm:w-[84px] h-[29px] bg-slate-200 rounded-3xl hover:bg-slate-300 text-[12px] sm:text-[14px]">Услуги</button>
+                        <button class="w-[120px] cursor-pointer sm:w-[144px] h-[29px] bg-slate-200 rounded-3xl hover:bg-slate-300 text-[12px] sm:text-[14px]">Схема работы</button>
+                        <button class="w-[90px] cursor-pointer sm:w-[106px] h-[29px] bg-slate-200 rounded-3xl hover:bg-slate-300 text-[12px] sm:text-[14px]">Контакты</button>
+                    </div>
+                    <h2 class="text-[24px] sm:text-[32px] lg:text-[45px] leading-tight">Казань, Бондаренко, 26, <br class="hidden sm:block"> офис 5, цокольный этаж</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="./mian.js"></script>
+</body>
+</html>
